@@ -236,8 +236,10 @@ clips are cut from the `-hd.mp4` files that site serves, the six covers are crop
 Instagram screenshots, and the logo is the site's own DM Serif Text wordmark
 rendered to PNG. The card clip is the
 supplied `Hannah-Investiert-case-study-4K (1).mp4` mockup. The "One Reel, 17,000 New
-Followers" figures come from Instagram's Reel insights (Dec 2026); it shows a still
-cropped from that screenshot until the reel's own file is supplied. The eToro ad is deliberately not shown. 16:9 slides there carry
+Followers" figures come from Instagram's Reel insights (Dec 2026); the clip
+is the first 57s of YouTube Short `n1azRe3irog`, the same reel. Short `zf78VfvUimc`
+has the same title but is a different video, so never pair it with those figures.
+The three website pictures and the two insight phones are device mockups of fresh hannahinvestiert.de shots and the supplied insight screenshots. The eToro ad is deliberately not shown. 16:9 slides there carry
 `.slide-wide`, which keeps their ratio on phones instead of cropping the speaker.
 
 Hano Crypto's mark is the client's own artwork at
