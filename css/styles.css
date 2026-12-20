@@ -1775,7 +1775,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 /* A single wide still that heads the gallery under it: one block, one gap. */
 .case-study .gallery.gallery-lead:has(+ .gallery){ margin-bottom:clamp(8px,1vw,12px); }
 @media (max-width:600px){
-  .case-study .gallery.gallery-lead .slide.slide-wide{ width:100%; max-width:100%; }
+  .case-study .gallery.gallery-lead .slide.slide-wide:only-child{ width:100%; max-width:100%; }
 }
 
 /* Phones cap a slide on both axes and crop the overflow, which cuts the speaker
