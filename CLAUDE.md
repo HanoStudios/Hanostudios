@@ -231,8 +231,9 @@ per-post metrics yet, so its right column carries the cross-posting paragraph.
 **`work/hannah-investiert.html` (2026-12-18, added on request)** is the sixth case
 study: the co-founder's own finance brand. Numbers (145,000+ followers, 30M views,
 2,000+) come from hannahinvestiert.de, 124k from Instagram, and the newsletter, 170+ paid
-members, 20k TikTok and the Deutsche Börse Frankfurt partnership from Hannah directly
-(2026-12-20, who said we can name them);
+members and the Deutsche Börse Frankfurt partnership from Hannah directly
+(2026-12-20, who said we can name them); TikTok (23.9K followers, 162.5K likes, three
+pinned videos at 917K views together) from a screenshot of the profile the same day;
 YouTube (9,130 subscribers, 2.0M views) was read off the channel the same day; they
 appear in copy, schema, both cards and `llms.txt`, so change them together. The
 clips are cut from the `-hd.mp4` files that site serves, the three covers are crops of
@@ -242,7 +243,7 @@ supplied `Hannah-Investiert-case-study-4K (1).mp4` mockup. The "One Reel, 17,000
 Followers" figures come from Instagram's Reel insights (Dec 2026); the clip
 is the first 57s of YouTube Short `n1azRe3irog`, the same reel. Short `zf78VfvUimc`
 has the same title but is a different video, so never pair it with those figures.
-The three website pictures and the two insight phones are device mockups of fresh hannahinvestiert.de shots and the supplied insight screenshots. The eToro ad is deliberately not shown. 16:9 slides there carry
+The three website pictures and the two insight phones are device mockups of fresh hannahinvestiert.de shots and the supplied insight screenshots. The eToro ad is deliberately not shown. The long version of the copy (2026-12-20) uses only public facts (the brand website, YouTube upload dates, the reel itself) plus our editing guides in general terms; membership price, course plans and affiliate terms are internal and must stay off the page. 16:9 slides there carry
 `.slide-wide`, which keeps their ratio on phones instead of cropping the speaker.
 
 Hano Crypto's mark is the client's own artwork at

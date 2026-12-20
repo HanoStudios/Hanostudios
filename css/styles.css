@@ -1721,7 +1721,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
   line-height:1.6 !important;
   letter-spacing:-.01em;
 }
-.case-study .case-why .case-why-lead + p{
+.case-study .case-why .case-why-lead ~ p{
   margin-top:14px;
   font-size:clamp(11px,.95vw,13px);
   color:var(--ink-60);
