@@ -231,8 +231,8 @@ per-post metrics yet, so its right column carries the cross-posting paragraph.
 **`work/hannah-investiert.html` (2026-12-18, added on request)** is the sixth case
 study: the co-founder's own finance brand. Numbers (145,000+ followers, 30M views,
 2,000+) come from hannahinvestiert.de, 124k from Instagram, and the newsletter, 170+ paid
-members and 20k TikTok from Hannah directly (2026-12-20). Hannah also named Deutsche Börse
-Frankfurt as a brand partner: not on the site until permission to name them is confirmed;
+members, 20k TikTok and the Deutsche Börse Frankfurt partnership from Hannah directly
+(2026-12-20, who said we can name them);
 YouTube (9,130 subscribers, 2.0M views) was read off the channel the same day; they
 appear in copy, schema, both cards and `llms.txt`, so change them together. The
 clips are cut from the `-hd.mp4` files that site serves, the three covers are crops of
